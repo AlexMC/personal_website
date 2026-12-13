@@ -1,5 +1,5 @@
 ---
-title: 'My Stream Deck+ Stopped Living on My Desk'
+title: My Stream Deck+ Stopped Living on My Desk
 date: '2026-12-13'
 excerpt: >-
   I built four open-source tools around Elgato's Stream Deck+: a panel for the
@@ -12,6 +12,9 @@ tags:
   - Open Source
   - AI
   - Claude
+bsky:
+  uri: 'at://did:plc:e5jrggjpsfusibn5ejp6ajte/app.bsky.feed.post/3n4l5pyrhca2e'
+  author: alexmcpt.bsky.social
 ---
 
 It started with the agents.
