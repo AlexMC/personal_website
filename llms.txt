@@ -43,6 +43,7 @@ Alexandre Carvalho (also known as Alex Carvalho) is based in Lisbon, Portugal. H
 
 - [SetScout: Never Overpay for LEGO Again](https://setscout.app): A LEGO price tracker that watches 90+ retailers all day, alerts you when a set you want drops, and ranks the whole catalogue for people buying to hold.
 - [Ghost Runner: Race Your Last Run](https://getghostrunner.com): An iPhone and Apple Watch app that turns your Apple Health runs into routes, so you can race the ghost of your best time live on your wrist.
+- [Stream Deck+ Tools: Your Deck, Even When It's Not There](https://alexmc.github.io/stream-deck/): Four open-source tools for Elgato's Stream Deck+ on the Mac: a floating window that runs your plugins when the deck isn't with you, plugins for the coding agents in Rex and for Bambu Lab printers, and a small bus that shows what needs you.
 
 ## Work
 

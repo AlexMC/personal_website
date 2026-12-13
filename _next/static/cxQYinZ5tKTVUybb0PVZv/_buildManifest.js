@@ -18,7 +18,7 @@ self.__BUILD_MANIFEST = {
     "static/chunks/05p633q24~k0q.js"
   ],
   "/products": [
-    "static/chunks/0-vl6_qdc_xpi.js"
+    "static/chunks/11w9rbwwthle-.js"
   ],
   "/slashes": [
     "static/chunks/17m1qx4k39d3f.js"
