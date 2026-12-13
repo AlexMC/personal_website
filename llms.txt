@@ -32,6 +32,7 @@ Alexandre Carvalho (also known as Alex Carvalho) is based in Lisbon, Portugal. H
 
 ## Writing
 
+- [My Stream Deck+ Stopped Living on My Desk](https://alexcarvalho.me/blog/stream-deck-tools): I built four open-source tools around Elgato's Stream Deck+: a panel for the coding agents I run all day, one for my 3D printers, a small bus so they can tell each other what needs me, and a Mac app that brings the whole deck along when I leave the desk. (2026-12-13)
 - [From OpenClaw to Claude Code: Migrating My AI Assistant Setup to Anthropic](https://alexcarvalho.me/blog/from-openclaw-to-claude-code): I spent months building a personal AI assistant with OpenClaw. cron jobs,  Telegram integration, smart home control, the works. Then Claude Code shipped  Channels and I migrated the whole thing in a weekend. Here's how it went. (2026-04-08)
 - ["Making Sure" Is the Hardest Kind of Doing](https://alexcarvalho.me/blog/making-sure-is-the-hardest-kind-of-doing): After 20+ years managing tech product teams, I still struggle to explain what I actually do. The answer always starts with "making sure" — and that never felt like enough. Until I unpacked what it really means. (2026-03-13)
 - [My Homelab Setup: Three Locations, 20+ Services, Zero Cloud Dependencies](https://alexcarvalho.me/blog/my-homelab-setup): I run a multi-site homelab across three locations in Portugal, all connected via Tailscale and managed entirely as code with Ansible. Here's the full breakdown of hardware, services, and lessons learned. (2026-03-10)
