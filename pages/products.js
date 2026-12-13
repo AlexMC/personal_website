@@ -11,7 +11,7 @@ export default function Products({ products }) {
       <Seo
         title="Products"
         path="/products"
-        description={`Products built by ${site.name}: SetScout, a LEGO price tracker, and Ghost Runner, an iPhone and Apple Watch app for racing your previous runs.`}
+        description={`Products built by ${site.name}: SetScout, a LEGO price tracker; Ghost Runner, an iPhone and Apple Watch app for racing your previous runs; and open-source Stream Deck+ tools for the Mac.`}
         schema={[
           breadcrumbSchema([
             { name: 'Home', path: '/' },
